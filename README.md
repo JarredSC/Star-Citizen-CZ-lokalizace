@@ -116,10 +116,28 @@ Star Citizen je stále ve vývoji a z podstaty svého otevřeného vývoje obsah
 ---
 ## Změny
 
-### v0.9bb | 28-11-2026
+### v0.9bc | 01-12-2026
 
 [![Static Badge](https://img.shields.io/badge/PTU%205.0-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
 [![Static Badge](https://img.shields.io/badge/LIVE%204.10.3-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
+
+**Podrobnosti**
+* přeloženy a zrevidovány stávající překlady pro RedWind (80) - prosíme o kontrolu názvů misí v nákladních výtazích
+* přeloženy a zrevidovány stávající překlady pro Covalex (135) + doprovodné parametry (34) - prosíme o kontrolu názvů misí v nákladních výtazích
+* přeloženy a zrevidovány stávající překlady pro LingFamily (78) + doprovodné parametry (38) - prosíme o kontrolu názvů misí v nákladních výtazích
+* přeloženy a zrevidovány stávající překlady pro Hockrow mise (117)
+* přeloženy a zrevidovány stávající překlady pro Northrock mise (86)
+* přeloženy názvy typů lokací StarChitect (108)
+* přeloženy texty pro přístupové konzole a počítače ve StarChitect budovách (data storage, biosign monitor)
+* přeloženy texty na interakčních panelech pro StarChitect lokace - osvětlení, trezory, obrazovky, doručovací kiosek...
+
+* přidáno 24 nových parametrů
+* nově přeloženo 416 parametrů
+* upraveno 349 stávajících překladů
+* Opravené chyby z FixCZ: 1
+* přehled podle Item Class: Covalex (Covalex_) (166), Interiéry a architektura (Starchitect_) (144), Hockrow (Hockrow_) (117), LingFamily (LingFamily_) (114), northrock (northrock_) (87), RedWind (RedWind_) (80), Předměty a výstroj (item_) (25), MB (MB_) (9), CB (CB_) (5), Temp (Temp_) (3), Uživatelské rozhraní (UI) (ui_) (3), Frontend (Frontend_) (2), RN (RN_) (2), dfm (dfm_) (1), Kareah (Kareah_) (1), NYX (NYX_) (1), Ostatní (1), refinery (refinery_) (1), security (security_) (1), shop (shop_) (1), Usable (Usable_) (1)
+
+### v0.9bb | 28-11-2026
 
 * nově přeloženy 3 parametry
 * upraveno 28 stávajících překladů
