@@ -116,10 +116,23 @@ Star Citizen je stále ve vývoji a z podstaty svého otevřeného vývoje obsah
 ---
 ## Změny
 
-### v0.9bc | 01-12-2026
+### v0.9bd | 03-12-2026
 
 [![Static Badge](https://img.shields.io/badge/PTU%205.0-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
 [![Static Badge](https://img.shields.io/badge/LIVE%204.10.3-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
+
+**Podrobnosti**
+* úprava a doplění chybějících překladů pro arena_name parametry (109)
+* přeložny hauling mise pro LingFamily (12) – prosíme o kontrolu diakritiky názvu misí v UI nákladních výtahů
+* odebrání překladu a Starchitect archetypů, jelikož tvoří složeninu názvu lokalit, které ponecháváme bez překladu
+* přeloženy a zrevidovány stávající překlady pro Rayari a Cornerstone Development (50)
+* přeloženy a zrevidovány stávající překlady pro Adagio (76) - prosíme o kontrolu názvů misí v nákladních výtazích
+
+* nově přeloženo 1184 parametrů
+* upraveno 262 stávajících překladů
+* přehled podle Item Class: Interiéry a architektura (Starchitect_) (1180), area (area_) (109), Adagio (Adagio_) (76), RAIN (RAIN_) (27), CB (CB_) (23), LingFamilyHauling (LingFamilyHauling_) (12), delivery (delivery_) (5), notification (notification_) (3), Uživatelské rozhraní (UI) (ui_) (3), Frontend (Frontend_) (2), ShipSelector (ShipSelector_) (2), hauling (hauling_) (1), Předměty a výstroj (item_) (1), Ostatní (1), StatName (StatName_) (1)
+
+### v0.9bc | 01-12-2026
 
 **Podrobnosti**
 * přeloženy a zrevidovány stávající překlady pro RedWind (80) - prosíme o kontrolu názvů misí v nákladních výtazích
