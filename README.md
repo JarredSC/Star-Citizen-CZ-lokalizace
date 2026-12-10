@@ -116,10 +116,17 @@ Star Citizen je stále ve vývoji a z podstaty svého otevřeného vývoje obsah
 ---
 ## Změny
 
-### v0.9bd | 03-12-2026
+### v0.9be | 10-12-2026
 
 [![Static Badge](https://img.shields.io/badge/PTU%205.0-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
 [![Static Badge](https://img.shields.io/badge/LIVE%204.10.3-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
+
+**Podrobnosti**
+* Nově přeložené texty: +105
+* Nové texty: +42
+* Upravené texty: 382
+
+### v0.9bd | 03-12-2026
 
 **Podrobnosti**
 * úprava a doplění chybějících překladů pro arena_name parametry (109)
