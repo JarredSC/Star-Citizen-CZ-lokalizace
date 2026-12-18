@@ -116,10 +116,18 @@ Star Citizen je stále ve vývoji a z podstaty svého otevřeného vývoje obsah
 ---
 ## Změny
 
-### v0.9bg | 12-12-2026
+### v0.9bh | 18-12-2026
 
 [![Static Badge](https://img.shields.io/badge/PTU%205.0-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
 [![Static Badge](https://img.shields.io/badge/LIVE%204.10.3-brightgreen?style=for-the-badge&color=232323)![Static Badge](https://img.shields.io/badge/✔-%234cc71e?style=for-the-badge&labelColor=232323%20)](#)
+
+* přidáno 13 nových parametrů
+* nově přeloženo 13 parametrů
+* upraveno 17 stávajících překladů
+* Opravené chyby z FixCZ: 4
+* přehled podle Item Class: SOO (SOO_) (10), Předměty a výstroj (item_) (9), Lodě a vozidla (vehicle_) (4), Foxwell (Foxwell_) (2), Frontend (Frontend_) (2), notification (notification_) (2), Journal (Journal_) (1)
+
+### v0.9bg | 12-12-2026
 
 * přidáno 90 nových parametrů
 * nově přeloženy 2 parametry
